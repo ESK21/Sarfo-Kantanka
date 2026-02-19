@@ -1,0 +1,10 @@
+[build-system]
+requires = ["setuptools>=6.0.1", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "insight_hub"
+version = "0.1.0"
+
+[project.scripts]
+insight_hub = "insight_hub.main:main"

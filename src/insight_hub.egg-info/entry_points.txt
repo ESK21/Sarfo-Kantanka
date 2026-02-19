@@ -1,0 +1,2 @@
+[console_scripts]
+insight_hub = insight_hub.main:main

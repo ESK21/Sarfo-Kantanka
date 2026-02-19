@@ -1,0 +1,9 @@
+README.md
+pyproject.toml
+src/insight_hub/__init__.py
+src/insight_hub/main.py
+src/insight_hub.egg-info/PKG-INFO
+src/insight_hub.egg-info/SOURCES.txt
+src/insight_hub.egg-info/dependency_links.txt
+src/insight_hub.egg-info/entry_points.txt
+src/insight_hub.egg-info/top_level.txt
